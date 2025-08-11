@@ -1,0 +1,26 @@
+
+
+Paper View
+1.
+Title: Enhancing Cross-Dataset EEG Emotion Recognition: A Novel Approach with Emotional EEG Style Transfer Network
+link: [2403.16540] Enhancing Cross-Dataset EEG Emotion Recognition: A Novel Approach with Emotional EEG Style Transfer Network
+
+2.
+Title: Enhancing cross-subject EEG emotion recognition through multi-source manifold metric transfer learning
+link: Enhancing cross-subject EEG emotion recognition through multi-source manifold metric transfer learning - ScienceDirect
+
+3.
+Title: Attention-Driven Emotion Recognition in EEG: A Transformer-Based Approach With Cross-Dataset Fine-Tuning
+link: Attention-Driven Emotion Recognition in EEG: A Transformer-Based Approach With Cross-Dataset Fine-Tuning | IEEE Journals & Magazine | IEEE Xplore
+
+4.
+Title: Can Emotion Be Transferred?—A Review on Transfer Learning for EEG-Based Emotion Recognition
+link: Can Emotion Be Transferred?—A Review on Transfer Learning for EEG-Based Emotion Recognition | IEEE Journals & Magazine | IEEE Xplore
+
+5. 
+Title: Contrastive reinforced transfer learning for EEG-based emotion recognition with consideration of individual differences
+link: Contrastive reinforced transfer learning for EEG-based emotion recognition with consideration of individual differences - ScienceDirect
+
+6. 
+Title: Deciphering Feelings: Exploring EEG Data for Human Emotion Recognition
+link: Deciphering Feelings: Exploring EEG Data for Human Emotion Recognition | IEEE Conference Publication | IEEE Xplore

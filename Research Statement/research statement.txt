@@ -1,0 +1,7 @@
+I am doing research on how to recognize human emotions using brain signals, specifically from EEG (electroencephalogram) data. EEG is a way to record electrical activity from the brain using sensors placed on the head. It helps us understand what a person might be feeling — like happiness, sadness, or stress — by analyzing their brainwave patterns.
+
+But here’s the challenge: everyone’s brain signals are a little different, so a model that works well for one person might not work well for another. That’s where transfer learning comes in. Transfer learning is a technique that lets us take a model trained on one set of data and adapt it to work better on new data — like learning from one group of people and applying that knowledge to a different group.
+
+In my research, I studied many papers that use this idea. Some use deep learning models like CNNs (Convolutional Neural Networks) and Transformers, and others use new methods like contrastive learning. These models were tested on popular brain-signal datasets like SEED and DEAP, and some of them achieved very high accuracy — even up to 97% — in identifying emotions correctly.
+
+The goal of this research is to create smarter systems that can understand human emotions more accurately. This can help in areas like mental health support, emotion-aware devices, and better human-computer interaction.
